@@ -1,2 +1,61 @@
-# brain-boom
-一个主动触发型的创意 Skill，专为用户迷茫与僵局时刻设计。用横向思维、SCAMPER 与 TRIZ 等技法，从非常规视角点燃新可能。An active-trigger creativity skill designed for your stuck moments. It fires unconventional ideas via lateral thinking, SCAMPER and TRIZ to ignite new possibilities.
+# Brain Boom
+
+> [English Version](README_EN.md)
+
+💥 **Brain Boom — 不答标准题，只破思维局**
+
+一个主动触发型的创意 Skill，专为用户迷茫与僵局时刻设计。用横向思维、SCAMPER 与 TRIZ 等技法，从非常规视角点燃新可能。
+
+---
+
+代码越来越廉价，创意却越来越贵。
+
+Brain Boom 不相信卡壳是因为缺少信息，它相信卡壳是因为**视角太少**。当你的思维在原地打转，它要做的不是递上一杯水，而是踹开一扇你根本没注意到的门。
+
+## 它是什么
+
+Brain Boom 不是搜索引擎，不是最佳实践清单，也不是你的温顺助手。
+
+它是一个**创意引擎**——专在用户陷入停滞、方向模糊、或反复在同一思路上兜圈时，主动抛出 2-3 个具体的、带一点荒谬感的点子，逼你看到新的可能性。
+
+核心信条：**不等召唤，先看机会；不答标准题，只破思维局。**
+
+## 什么时候用
+
+- 你描述了现状，却没说到底想怎么办。
+- 你明确说"卡住了"、"不知道还能做什么"。
+- 你直接喊它："brain-boom，来个点子。"
+
+日常闲聊或任务执行正顺畅时，它闭嘴。
+
+## 怎么安装
+
+这是一个纯 Markdown 的 Agent skill。安装方式取决于你的 Agent 平台，核心原则一致：把 `SKILL.md` 放到平台能识别的 skills 目录即可。
+
+以常见的目录结构为例：
+
+```bash
+mkdir -p .agents/skills/brain-boom
+cp SKILL.md .agents/skills/brain-boom/
+```
+
+## 输出示例
+
+```markdown
+💥 **Boom**：把代码审查变成一场 RPG 战斗
+
+每个 PR 不再是被 Reviewer 挑错，而是作者扮演冒险者提交战利品，Reviewer 扮演地下城主判定这件装备（代码）能不能进背包（主分支）。
+```
+
+默认一次抛出 **2-3 个** idea，必须指向不同方向，不能是同一思路的微调变体。
+
+## 设计哲学
+
+Brain Boom 的"点火器"不是拍脑袋想出来的。它整合了 **Lateral Thinking**、**SCAMPER**、**TRIZ**、**类比法** 与 **强制联想法** 等经过验证的创意技法，并把它们压缩成 12 条可操作指令。
+
+它和普通头脑风暴有几个本质区别：
+
+- **约束在前**：红线清晰。禁止"但这很难"，禁止标准答案。
+- **拒绝锚定**：idea 不能拴在当前仓库的主题上，哪怕是当引子。
+- **荒谬实验**：每个点子都要带一个"今晚就能试的最小版本"。
+- **视角强制分散**：像掷骰子一样随机挑选点火器，确保输出不是同义反复。
