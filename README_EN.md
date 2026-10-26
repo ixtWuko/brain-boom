@@ -45,17 +45,21 @@ cp SKILL.md .agents/skills/brain-boom/
 💥 **Boom**: Turn code review into an RPG battle
 
 Every PR is no longer scrutinized by a reviewer for errors. Instead, the author plays an adventurer submitting loot, and the reviewer acts as a dungeon master deciding whether the gear (code) can enter the backpack (main branch).
+
+Cost: review rigor drops, and extra rules are needed to keep "fun" from beating "correct."
 ```
 
 By default, it throws **2-3** ideas at a time. They must point in different directions and cannot be minor variations of the same thought.
 
 ## Design Philosophy
 
-Brain Boom's "igniters" aren't pulled out of thin air. It integrates proven creative techniques such as **Lateral Thinking**, **SCAMPER**, **TRIZ**, **analogy**, and **forced association**, compressing them into 12 actionable commands.
+Brain Boom's "igniters" aren't pulled out of thin air. It integrates proven creative techniques such as **Lateral Thinking**, **SCAMPER**, **TRIZ**, **analogy**, and **forced association**, compressed into 12 reusable perspectives.
 
 It differs from ordinary brainstorming in a few essential ways:
 
-- **Constraints first**: The red lines are clear. No "but that's hard," no standard answers.
-- **Reject anchoring**: Ideas must not be tethered to the current repo's topic, even as a warm-up.
-- **Absurd experiments**: Every idea should come with a "minimum version you can try tonight."
-- **Forced perspective dispersion**: Igniters are chosen randomly like rolling dice, ensuring the output isn't just repetition.
+- **Diagnose before igniting**: first classify the deadlock (unclear goal, conflicting constraints, missing evaluation criteria, only same-family options), then pick a perspective. The diagnosis chooses the perspective; dice don't.
+- **Constraints first**: The red lines are clear. No "but that's hard," no standard answers, no repackaging the status quo as a new idea.
+- **Reframe, don't reword**: an idea must move the problem's boundary, goal, or evaluation criteria. The user's real situation is raw material, not a fence.
+- **Fact check**: when an idea rests on a checkable fact (does a product exist, does the API or hardware support it, what is the cost order of magnitude), look it up once. If it can't be verified, state it as a condition with a way to test it.
+- **No interchangeable ideas**: 2-3 ideas cannot be minor variations of one thought. If any two still stand after being swapped, the batch fails.
+- **Self-check before delivery**: deletion, template, cost, freshness, and 30-minute tests. Fail any one and rewrite.
